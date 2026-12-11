@@ -16,3 +16,9 @@
   --leftbar-item-bg: #e9ece4;
   --leftbar-search-line: #dddfd7;
 }
+
+.navbar.top nav.post > a.active {
+  background: var(--theme);
+  color: #fff;
+  font-weight: 600;
+}
